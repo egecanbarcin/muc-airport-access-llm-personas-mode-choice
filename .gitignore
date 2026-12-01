@@ -1,0 +1,38 @@
+# --- FMG data under NDA: never commit ---
+source_material/
+Airside/
+**/Airside/
+*FILTERDATA*
+*FMG_MUC*
+*Flugplan*
+*flightplan*
+*.zip
+# raw spreadsheets are blocked by default; add derived ones explicitly with git add -f after checking
+*.xlsx
+*.xls
+*.csv.gz
+
+# --- big public inputs (download, see README) ---
+factor_model/data_public/r5r/
+factor_model/data_public/_download_original/
+factor_model/data_public/_old_network_without_ICE/
+factor_model/data_public/_discarded_steps_reused_from_memory/
+*.osm.pbf
+*.pbf.mapdb*
+network.dat
+
+# --- secrets ---
+.env
+*.key
+*secret*
+
+# --- system / tooling ---
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+*.log
+*.bak*.py
+_github_export/

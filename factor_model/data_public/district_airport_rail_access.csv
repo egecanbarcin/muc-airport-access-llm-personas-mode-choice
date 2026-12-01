@@ -1,0 +1,97 @@
+nuts,district,pop,share_pop_1km_direct_airport_train,share_pop_3km_direct_airport_train,mean_km_to_direct_airport_station,trains_per_h_nearest_within_3km
+DE211,"Ingolstadt, Kreisfreie Stadt",137429.0,0.0,0.0,47.233,0.0
+DE212,"München, Kreisfreie Stadt",1478764.0,0.228,0.678,2.415,3.189
+DE213,"Rosenheim, Kreisfreie Stadt",62880.0,0.0,0.0,47.976,0.0
+DE214,Altötting,111060.0,0.0,0.0,57.373,0.0
+DE215,Berchtesgadener Land,103407.0,0.0,0.0,102.788,0.0
+DE216,Bad Tölz-Wolfratshausen,128119.0,0.0,0.0,31.733,0.0
+DE217,Dachau,145773.0,0.0,0.003,12.659,0.009
+DE218,Ebersberg,142561.0,0.0,0.0,18.17,0.0
+DE219,Eichstätt,132530.0,0.0,0.0,53.916,0.0
+DE21A,Erding,137209.0,0.0,0.0,16.775,0.0
+DE21B,Freising,179641.0,0.24,0.606,4.421,0.979
+DE21C,Fürstenfeldbruck,213651.0,0.146,0.196,7.69,0.588
+DE21D,Garmisch-Partenkirchen,88975.0,0.0,0.0,48.387,0.0
+DE21E,Landsberg am Lech,119887.0,0.0,0.0,19.078,0.0
+DE21F,Miesbach,96048.0,0.0,0.0,40.381,0.0
+DE21G,Mühldorf a. Inn,119799.0,0.0,0.0,40.448,0.0
+DE21H,"München, Landkreis",354668.0,0.138,0.227,7.227,0.68
+DE21I,Neuburg-Schrobenhausen,96685.0,0.0,0.0,49.12,0.0
+DE21J,Pfaffenhofen a. d. Ilm,127502.0,0.0,0.0,29.304,0.0
+DE21K,"Rosenheim, Landkreis",253055.0,0.0,0.0,48.978,0.0
+DE21L,Starnberg,135947.0,0.224,0.338,6.198,1.014
+DE21M,Traunstein,170281.0,0.0,0.0,74.396,0.0
+DE21N,Weilheim-Schongau,136536.0,0.0,0.0,25.76,0.0
+DE221,"Landshut, Kreisfreie Stadt",69639.0,0.209,0.76,2.124,0.757
+DE222,"Passau, Kreisfreie Stadt",51100.0,0.0,0.0,91.852,0.0
+DE223,"Straubing, Kreisfreie Stadt",46110.0,0.0,0.0,26.956,0.0
+DE224,Deggendorf,118699.0,0.0,0.0,57.083,0.0
+DE225,Freyung-Grafenau,77274.0,0.0,0.0,94.87,0.0
+DE226,Kelheim,123292.0,0.0,0.0,20.78,0.0
+DE227,"Landshut, Landkreis",156654.0,0.059,0.155,10.449,0.117
+DE228,"Passau, Landkreis",191611.0,0.0,0.0,87.445,0.0
+DE229,Regen,76296.0,0.0,0.0,64.906,0.0
+DE22A,Rottal-Inn,117457.0,0.0,0.0,57.236,0.0
+DE22B,Straubing-Bogen,101483.0,0.0,0.0,28.894,0.0
+DE22C,Dingolfing-Landau,98032.0,0.0,0.0,30.223,0.0
+DE231,"Amberg, Kreisfreie Stadt",41564.0,0.0,0.0,51.321,0.0
+DE232,"Regensburg, Kreisfreie Stadt",145812.0,0.165,0.746,2.193,0.746
+DE233,"Weiden i. d. Opf, Kreisfreie Stadt",42091.0,0.0,0.0,74.071,0.0
+DE234,Amberg-Sulzbach,102658.0,0.0,0.0,58.839,0.0
+DE235,Cham,125571.0,0.0,0.0,48.269,0.0
+DE236,Neumarkt i. d. OPf.,135827.0,0.0,0.0,51.189,0.0
+DE237,Neustadt a. d. Waldnaab,94676.0,0.0,0.0,77.214,0.0
+DE238,"Regensburg, Landkreis",190272.0,0.043,0.108,9.616,0.108
+DE239,Schwandorf,146800.0,0.0,0.0,36.976,0.0
+DE23A,Tirschenreuth,72216.0,0.0,0.0,100.541,0.0
+DE241,"Bamberg, Kreisfreie Stadt",72420.0,0.0,0.0,131.452,0.0
+DE242,"Bayreuth, Kreisfreie Stadt",72240.0,0.0,0.0,110.259,0.0
+DE243,"Coburg, Kreisfreie Stadt",40696.0,0.0,0.0,161.315,0.0
+DE244,"Hof, Kreisfreie Stadt",45375.0,0.0,0.0,145.343,0.0
+DE245,"Bamberg, Landkreis",146893.0,0.0,0.0,132.107,0.0
+DE246,"Bayreuth, Landkreis",102125.0,0.0,0.0,106.425,0.0
+DE247,"Coburg, Landkreis",83551.0,0.0,0.0,160.837,0.0
+DE248,Forchheim,116625.0,0.0,0.0,104.767,0.0
+DE249,"Hof, Landkreis",92557.0,0.0,0.0,141.845,0.0
+DE24A,Kronach,64986.0,0.0,0.0,152.734,0.0
+DE24B,Kulmbach,71129.0,0.0,0.0,129.177,0.0
+DE24C,Lichtenfels,67326.0,0.0,0.0,143.215,0.0
+DE24D,Wunsiedel i. Fichtelgebirge,70369.0,0.0,0.0,119.243,0.0
+DE251,"Ansbach, Kreisfreie Stadt",39717.0,0.0,0.0,115.8,0.0
+DE252,"Erlangen, Kreisfreie Stadt",109029.0,0.0,0.0,102.711,0.0
+DE253,"Fürth, Kreisfreie Stadt",128913.0,0.0,0.0,96.659,0.0
+DE254,"Nürnberg, Kreisfreie Stadt",519674.0,0.0,0.0,88.378,0.0
+DE255,"Schwabach, Kreisfreie Stadt",40974.0,0.0,0.0,86.128,0.0
+DE256,"Ansbach, Landkreis",185354.0,0.0,0.0,120.314,0.0
+DE257,Erlangen-Höchstadt,138897.0,0.0,0.0,107.566,0.0
+DE258,"Fürth, Landkreis",113755.0,0.0,0.0,100.042,0.0
+DE259,Nürnberger Land,175143.0,0.0,0.0,76.591,0.0
+DE25A,Neustadt a. d. Aisch-Bad Windsheim,99936.0,0.0,0.0,131.26,0.0
+DE25B,Roth,127020.0,0.0,0.0,76.627,0.0
+DE25C,Weißenburg-Gunzenhausen,94039.0,0.0,0.0,88.382,0.0
+DE261,"Aschaffenburg, Kreisfreie Stadt",71970.0,0.0,0.0,238.987,0.0
+DE262,"Schweinfurt, Kreisfreie Stadt",53459.0,0.0,0.0,178.307,0.0
+DE263,"Würzburg, Kreisfreie Stadt",131780.0,0.0,0.0,178.606,0.0
+DE264,"Aschaffenburg, Landkreis",170662.0,0.0,0.0,240.579,0.0
+DE265,Bad Kissingen,102564.0,0.0,0.0,201.951,0.0
+DE266,Rhön-Grabfeld,79460.0,0.0,0.0,201.068,0.0
+DE267,Haßberge,82236.0,0.0,0.0,158.053,0.0
+DE268,Kitzingen,90200.0,0.0,0.0,159.968,0.0
+DE269,Miltenberg,126896.0,0.0,0.0,227.253,0.0
+DE26A,Main-Spessart,125185.0,0.0,0.0,205.402,0.0
+DE26B,"Schweinfurt, Landkreis",115063.0,0.0,0.0,175.303,0.0
+DE26C,"Würzburg, Landkreis",159302.0,0.0,0.0,179.017,0.0
+DE271,"Augsburg, Kreisfreie Stadt",298307.0,0.0,0.0,40.691,0.0
+DE272,"Kaufbeuren, Kreisfreie Stadt",45103.0,0.0,0.0,42.397,0.0
+DE273,"Kempten (Allgäu), Kreisfreie Stadt",65464.0,0.0,0.0,71.042,0.0
+DE274,"Memmingen, Kreisfreie Stadt",43691.0,0.0,0.0,74.459,0.0
+DE275,Aichach-Friedberg,134502.0,0.0,0.0,37.202,0.0
+DE276,"Augsburg, Landkreis",254110.0,0.0,0.0,45.558,0.0
+DE277,Dillingen a.d. Donau,96574.0,0.0,0.0,78.325,0.0
+DE278,Günzburg,127334.0,0.0,0.0,72.435,0.0
+DE279,Neu-Ulm,178661.0,0.0,0.0,89.037,0.0
+DE27A,Lindau (Bodensee),81604.0,0.0,0.0,112.356,0.0
+DE27B,Ostallgäu,139114.0,0.0,0.0,48.897,0.0
+DE27C,Unterallgäu,141613.0,0.0,0.0,58.649,0.0
+DE27D,Donau-Ries,133133.0,0.0,0.0,86.051,0.0
+DE27E,Oberallgäu,150903.0,0.0,0.0,80.388,0.0

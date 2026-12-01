@@ -1,0 +1,126 @@
+{
+ "_about": "Figures transcribed from the traffic study for the planned event hall MUCcc at Munich Airport (Verkehrsuntersuchung MUCcc, submission version, Stand 20.01.2025; file 250120_Verkehrsgutachten_MUCcc_Abgabe_komplett.pdf). Person trips, both directions unless stated. Air passengers are weighted x1.5 ('Kofferfaktor') in the load checks.",
+ "event": {
+  "visitors": 20000,
+  "pt_person_trips_2027": 6300,
+  "pt_person_trips_2035": 6600,
+  "start": "20:00",
+  "end": "about 23:00",
+  "arrival_peak_hour_at_Besucherpark": "18:30-19:30",
+  "share_of_pt_arrivals_in_peak_hour_pct": 62.5,
+  "_page": "p. 17, Tables 5-6"
+ },
+ "vdv_load_factor_guideline_pct": 65,
+ "seat_capacity_per_hour_and_direction": {
+  "S8_2027": {
+   "value": 5508,
+   "basis": "20-min headway, long trains 3 x 3 x 612"
+  },
+  "S1_2027": {
+   "value": 3672,
+   "basis": "20-min headway, 3 x 2 x 612"
+  },
+  "UEFEX_2027": {
+   "value": 680,
+   "basis": "hourly, 1 x 2 x 340"
+  },
+  "Bus635_2027": {
+   "value": 582,
+   "basis": "6 x 97"
+  },
+  "S8_2035": {
+   "value": 7344,
+   "basis": "15-min headway, long trains 4 x 3 x 612"
+  },
+  "_page": "p. 16 (Table 4 and capacity list)"
+ },
+ "workday_with_event_2027_person_trips": {
+  "_page": "p. 32, Table 11",
+  "columns": [
+   "airport_related",
+   "normal_workday",
+   "event",
+   "total"
+  ],
+  "rows": {
+   "Hallbergmoos - Besucherpark (S8)": [
+    30300,
+    2300,
+    6900,
+    39400
+   ],
+   "Neufahrn - Besucherpark (S1)": [
+    9400,
+    1000,
+    3800,
+    14200
+   ],
+   "Freising - Besucherpark (ÜFEX)": [
+    3800,
+    1300,
+    200,
+    5300
+   ],
+   "Freising - Besucherpark (Bus 635)": [
+    1800,
+    400,
+    1300,
+    3500
+   ],
+   "Leuchtenbergring - Daglfing (S8)": [
+    28100,
+    35800,
+    5900,
+    69800
+   ],
+   "Laim - Moosach (S1)": [
+    5800,
+    41400,
+    2400,
+    49500
+   ]
+  }
+ },
+ "design_hour_load_2027_to_event": {
+  "_page": "p. 37, Table 19 (without relief concept)",
+  "columns": [
+   "passengers_in_design_hour",
+   "seats_per_hour",
+   "load_pct"
+  ],
+  "rows": {
+   "Hallbergmoos - Besucherpark (S8)": [
+    3490,
+    5508,
+    63
+   ],
+   "Neufahrn - Besucherpark (S1)": [
+    1640,
+    3672,
+    45
+   ],
+   "Freising - Besucherpark (ÜFEX)": [
+    300,
+    680,
+    45
+   ],
+   "Freising - Besucherpark (Bus 635)": [
+    500,
+    582,
+    86
+   ],
+   "Leuchtenbergring - Daglfing (S8)": [
+    4290,
+    5508,
+    78
+   ],
+   "Laim - Moosach (S1)": [
+    3060,
+    5508,
+    56
+   ]
+  }
+ },
+ "airport_related_s8_share": "almost three quarters of airport-related PT in 2027 uses the S8 (p. 26)",
+ "vdv_load_factor_guideline_note": "VDV guideline 65 %: loads above 65 % are \"critical\", from 100 % overloaded (p. 21, section 3.2.5)"
+}

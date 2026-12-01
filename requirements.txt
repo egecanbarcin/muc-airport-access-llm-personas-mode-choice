@@ -1,0 +1,10 @@
+# Python 3.11+
+numpy
+pandas
+scipy
+openpyxl
+matplotlib
+requests
+shapely        # scripts/make_poster_figures.py (district map)
+pillow         # poster_markup/
+reportlab      # poster_markup/

@@ -1,0 +1,19 @@
+nuts,district,mvv_zone_estimate,route_via_zone_M,verified,note
+DE212,München (city),M,yes,no,"City to airport = M-5 (7 zones); confirmed by MVV examples"
+DE21H,München (Landkreis),1,yes,no,"Mixed M/1/2; most trips need M-5"
+DE217,Dachau,1,yes,no,
+DE218,Ebersberg,3,yes,no,
+DE21A,Erding,4,no,no,"Near airport; stations Erding/Altenerding cannot sell Airport-City-Day-Ticket (MVG FAQ)"
+DE21B,Freising,4,no,no,"Near airport; S1 does not pass zone M"
+DE21C,Fürstenfeldbruck,2,yes,no,
+DE21L,Starnberg,2,yes,no,
+DE216,Bad Tölz-Wolfratshausen,5,yes,no,
+DE21F,Miesbach,6,yes,no,
+DE21K,Rosenheim (Landkreis),8,yes,no,
+DE213,Rosenheim (city),8,yes,no,
+DE21N,Weilheim-Schongau,6,yes,no,
+DE21E,Landsberg am Lech,6,yes,no,
+DE21D,Garmisch-Partenkirchen,9,yes,no,
+DE21G,Mühldorf a. Inn,8,no,no,"Route via Erding/Markt Schwaben may avoid zone M; check"
+DE221,Landshut (city),7,no,no,"Regional train/ÜFEX to airport without zone M"
+DE227,Landshut (Landkreis),7,no,no,

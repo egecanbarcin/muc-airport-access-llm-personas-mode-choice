@@ -1,0 +1,32 @@
+{
+  "_about": "Weights for Generalised Travel Time (GTT), in in-vehicle-minute equivalents. Read by scripts/gtt_model.py. These are stated assumptions from the literature; the component model in gtt_model.py estimates the weights from the FMG data as a check.",
+  "base": {
+    "walk": 2.0,
+    "transfer_wait": 2.0,
+    "transfer_penalty_min": 10.0,
+    "schedule_delay": 1.0
+  },
+  "low":  {"walk": 1.5, "transfer_wait": 1.5, "transfer_penalty_min": 5.0,  "schedule_delay": 0.5},
+  "high": {"walk": 2.5, "transfer_wait": 2.5, "transfer_penalty_min": 20.0, "schedule_delay": 2.0},
+  "car": {
+    "congestion_factor": 1.0,
+    "parked_access_walk_min": 10.0,
+    "rental_access_walk_min": 15.0,
+    "taxi_wait_min": 0.0,
+    "dropoff_extra_min": 0.0,
+    "_note": "r5r car times are free-flow. Parked: walk/shuttle from the car park; rental: pick-up and walk; taxi pre-booked. Walking minutes get the walk weight, waiting the transfer_wait weight."
+  },
+  "definitions": {
+    "GTT_PT": "walk x (access + egress + transfer walking) + ride + transfer_wait x waiting at transfers + transfer_penalty x (n_rides - 1) + schedule_delay x SD",
+    "SD (schedule delay)": "For a planned airport trip the passenger leaves home to catch a given train, so there is no initial wait; instead they arrive at MUC earlier than they would like. With desired arrival times spread evenly, SD = sum(h^2) / (2 sum(h)) over the gaps h between successive arrivals at MUC (= H/2 for a regular headway H).",
+    "Waiting time equivalent (WTE)": "transfer_wait x waiting at transfers + schedule_delay x SD: all waiting-type time, in in-vehicle minutes",
+    "GTT_car": "congestion_factor x free-flow drive + mode-specific extra (parked: walk x 10 min, rental: walk x 15 min, taxi: wait x taxi_wait)",
+    "GC (generalised cost, MVV area only)": "cost per traveller + value of time x GTT / 60"
+  },
+  "sources": [
+    "Wardman, M. (2004). Public transport values of time. Transport Policy 11(4), 363-377: walk and wait time valued at about 1.5 to 2 times in-vehicle time.",
+    "Abrantes, P. A. L. and Wardman, M. R. (2011). Meta-analysis of UK values of travel time: An update. Transportation Research Part A 45(1), 1-17: multipliers for walk, wait, headway and interchange.",
+    "Small, K. A. (1982). The scheduling of consumer activities: work trips. American Economic Review 72(3), 467-479: schedule delay early and late.",
+    "Convention used here: walking and waiting = 2 x in-vehicle time; check the exact multipliers in the sources before quoting them on the poster."
+  ]
+}
