@@ -83,7 +83,7 @@ def call(model, messages, temperature, key, tries=8, api=None):
         try:
             r = requests.post(f"{api}/chat/completions", timeout=120,
                               headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
-                                       "X-Title": "TUM project seminar MUC access mode"},
+                                       "X-Title": "TUM Project Seminar MUC access mode"},
                               json={"model": model, "messages": messages, "temperature": temperature,
                                     "max_tokens": 1500, "reasoning": {"effort": "low"}, "usage": {"include": True}})
             if r.status_code == 200:

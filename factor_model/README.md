@@ -1,4 +1,4 @@
-# Factor model: what drives MUC access mode choice (Stage A)
+# Factor Model: What Drives MUC Access Mode Choice (Stage A)
 
 Everything in this folder runs on your own machine. FMG data never leave it;
 only derived results (coefficients, factor importance, effects, fit) are
@@ -26,7 +26,7 @@ python3 factor_model/estimate_factor_model.py
 Needs Python with pandas, numpy, scipy, openpyxl. Reads
 `source_material/FMG_MUC_FILTERDATA_Access_ModalSplit_Overview_final.xlsx` (sheet 3).
 
-## Model (version 0)
+## Model (Version 0)
 
 - Alternatives: rail (S-Bahn + ÜFEX, reference), car parked (all parking types),
   dropped off, taxi/ride-hailing, rental/car sharing, bus/other.
@@ -41,7 +41,7 @@ Needs Python with pandas, numpy, scipy, openpyxl. Reads
 - Validation: 5-fold cross-validation by district, compared with a model that only
   knows purpose and resident/visitor.
 
-## Stage B: LLM test
+## Stage B: LLM Test
 
 ```
 export OPENROUTER_API_KEY=...                               # in the terminal, never in a file
@@ -55,7 +55,7 @@ door-to-door car and PT times). Run the main test after the travel times exist, 
 logit use the same information. `results/llm_runs/_selftest/` holds invented answers used only
 to test the pipeline; ignore it.
 
-## Next steps
+## Next Steps
 
 1. Download the Bavaria OSM file and a GTFS feed (links in the R script), run the R
    script, then rerun the Python model: the travel-time ratio enters automatically.

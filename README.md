@@ -1,11 +1,11 @@
-# Access mode choice to Munich Airport (MUC): factors, generalised travel time and LLM personas
+# Access Mode Choice to Munich Airport (MUC): Factors, Generalised Travel Time and LLM Personas
 
-**TUM MSc project seminar "Mobility hub Munich International Airport" (WS 2026/27), Topic 3**
-Ege Can Barçın and Rodrigo Iturralde · supervisor Ioannis Tzachristas
+**TUM MSc Project Seminar "Mobility Hub Munich International Airport" (WS 2026/27), Topic 3**
+Ege Can Barçın and Rodrigo Iturralde · Supervisor: Ioannis Tzachristas
 
 This repository holds the **code, public input data and method documentation** of our study of how air passengers reach Munich Airport. The analysis also uses the Flughafen München GmbH (FMG) passenger survey and flight plans, which are confidential. Neither those files nor any results derived from them are included here. Scripts that need them are marked below, and they run only where the data are available. See [`DATA_RULES.md`](DATA_RULES.md).
 
-## Research question
+## Research Question
 
 **Main:** can LLM personas built from passenger survey segments reproduce how MUC passengers choose their access mode, and react plausibly when travel time or cost changes?
 
@@ -17,7 +17,7 @@ This repository holds the **code, public input data and method documentation** o
 | RQ4 | Do LLM personas match the observed shares and the logit model's reactions? | `factor_model/llm/` |
 | RQ5 | Which measures, disruptions and events shift passengers to or from rail? | `scripts/gtt_mnl_scenarios.py`, scenarios in `llm/METHOD.md` |
 
-## Methods in short
+## Methods in Short
 
 - **Personas:** survey segments (trip purpose, resident or visitor, origin zone) are merged until neighbouring groups differ meaningfully (Cramér's V). The result is 16 personas, described in plain words only: [`factor_model/llm/inputs/personas_public.csv`](factor_model/llm/inputs/personas_public.csv).
 - **Generalised travel time:** r5r (OpenStreetMap + GTFS Germany) on 1 km Zensus origins, in three departure windows (04:00, 08:00, 12:00).
@@ -30,7 +30,7 @@ This repository holds the **code, public input data and method documentation** o
   - 14 scenarios besides today's situation: S-Bahn delays, closures, fewer changes, more trains, parking prices, a drop-off fee, early flights, and events at the planned MUCcc arena and Oktoberfest.
   - Answers are scored against the survey with mean absolute error vs a naive benchmark, bias per mode, rank correlation and group contrasts. Reactions are compared with the MNL.
 
-## Repository layout
+## Repository Layout
 
 ```
 factor_model/
@@ -44,7 +44,7 @@ factor_model/
   llm/                            prompt builder, runner (OpenRouter), evaluation, figure scripts, prompts
 ```
 
-## How to run
+## How to Run
 
 Python 3.11+ (`pip install -r requirements.txt`) and R with `r5r` + `dplyr` (Java 21, at least 10 GB heap).
 
@@ -62,10 +62,10 @@ python3 factor_model/llm/run_llm_personas.py --models openai/gpt-6-luna --draws 
 
 Scoring the answers (`evaluate_llm.py`, `build_llm_comparison_tables.py`) and the persona, factor and GTT models need the survey-derived tables. Those exist only on the team's machine and in the private repository.
 
-## Related work
+## Related Work
 
 - LLM persona data model study on MiD 2023 and Munich Airport (supervisor): [jtzach/air-passenger-LLM-PDM-study](https://github.com/jtzach/air-passenger-LLM-PDM-study)
 
-## Data sources (public)
+## Data Sources (Public)
 
 OpenStreetMap (Geofabrik), GTFS Germany (gtfs.de), Zensus 2022, MiD 2023 (published district estimates and tables), MVV tariffs 2026, Munich taxi tariff, MUC parking prices, Bavarian Landtag Drs. 19/11421 (S-Bahn punctuality), DB/BEG punctuality reports, Verkehrsuntersuchung MUCcc (20.01.2025), Munich Airport Annual Traffic Report 2025.

@@ -1,4 +1,4 @@
-# Data rules
+# Data Rules
 
 1. **FMG source data never enter a repository**, private or public: no survey workbooks, no flight plans
    (`source_material/`, `Airside/`), no single survey rows, no screenshots of them. `.gitignore` blocks the usual

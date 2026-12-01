@@ -1,6 +1,6 @@
 # =============================================================================
 # Public transport and car travel times to MUC per district (r5r)
-# TUM Project Seminar "Mobility hub Munich International Airport", Topic 3
+# TUM Project Seminar "Mobility Hub Munich International Airport", Topic 3
 #
 # Output: factor_model/data_public/district_travel_times.csv
 #         columns: nuts, tt_pt, tt_car, tt_pt_early, n_rides

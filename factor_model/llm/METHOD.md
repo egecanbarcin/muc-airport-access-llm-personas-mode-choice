@@ -1,8 +1,8 @@
-# LLM persona test: method
+# LLM Persona Test: Method
 
 **Main research question.** Can LLM personas built from the FMG survey segments reproduce the access modes that Munich Airport passengers choose, and do they react plausibly when travel time or cost changes?
 
-## 1. Inputs (public, sent to OpenRouter)
+## 1. Inputs (Public, Sent to OpenRouter)
 
 - **Personas:** 16 FMG segments (purpose × resident/visitor × origin zone group), from `scripts/build_personas_fmg.py`. The cards describe the passenger and contain no observed shares.
 - **Options:** the 6 access modes the FMG survey uses: train (S-Bahn + regional/ÜFEX), bus, own car parked, drop-off, taxi/ride-hailing, rental/car sharing. Visitors have no own car to park.
@@ -15,7 +15,7 @@
 
 FMG data never leave the Mac. The comparison with the survey runs locally (`evaluate_llm.py`).
 
-## 2a. Scenarios (condition B, the 6 MVV personas)
+## 2a. Scenarios (Condition B, the 6 MVV Personas)
 
 Every scenario says what the LLM answer is checked against. Only checked scenarios can support a claim that the LLM "predicts"; the others show whether its reactions point the right way and how large they are, which is useful for planners where no data exist.
 
@@ -63,7 +63,7 @@ Every scenario says what the LLM answer is checked against. Only checked scenari
    - Does the model react to the attributes, or does it answer from stereotypes?
 4. **Answer quality:** share of unreadable answers, and position bias (how often the first option is chosen, compared with 1 / number of options).
 
-## 4. Run order
+## 4. Run Order
 
 ```bash
 cd ~/Downloads/MUC_Airport_Project_Seminar_WiSe2026_TUM
@@ -75,7 +75,7 @@ python3 factor_model/llm/run_llm_personas.py --models <id> --draws 5 --only P01,
 python3 factor_model/llm/evaluate_llm.py
 ```
 
-## 5. Limits to report
+## 5. Limits to Report
 
 - The personas are segments, not individuals, so party size, luggage, car ownership and income are unspecified.
 - Car times are free flow.
@@ -85,7 +85,7 @@ python3 factor_model/llm/evaluate_llm.py
 
 Source for the arena scenarios: Verkehrsuntersuchung MUCcc, submission version 20.01.2025 (Tables 2, 19–21, 47; sections 2.2, 3.2.6, 3.5.1). The study counts air passengers x1.5 for luggage, and FMG made reliable transport for air passengers a condition of the project.
 
-## 2b Hint / no-hint arm (added 1 Dec 2026)
+## 2b Hint / No-Hint Arm (Added 1 Dec 2026)
 Following the MiD hint arm of the Munich LLM-persona paper, `--hint public` adds one paragraph with overall
 access shares to the prompt. Source: Munich Airport, *Annual Traffic Report 2025*, p. 11 (public): S-Bahn 34 %,
 ÜFEX 2 %, private car 34 %, rental & car sharing 6 %, bus & transfer services 15 %, taxi 9 %.

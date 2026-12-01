@@ -1,6 +1,6 @@
 # =============================================================================
 # Components of the public transport trip to MUC, for Generalised Travel Time
-# TUM Project Seminar "Mobility hub Munich International Airport", Topic 3
+# TUM Project Seminar "Mobility Hub Munich International Airport", Topic 3
 #
 # What it does
 #   For every sampled origin cell it asks r5r for the best PT trip to MUC at
