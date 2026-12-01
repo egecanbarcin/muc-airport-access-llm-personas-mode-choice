@@ -85,7 +85,7 @@ python3 factor_model/llm/evaluate_llm.py
 
 Source for the arena scenarios: Verkehrsuntersuchung MUCcc, submission version 20.01.2025 (Tables 2, 19–21, 47; sections 2.2, 3.2.6, 3.5.1). The study counts air passengers x1.5 for luggage, and FMG made reliable transport for air passengers a condition of the project.
 
-## 2b Hint / No-Hint Arm (Added 1 Dec 2026)
+## 2b Hint / No-Hint Arm 
 Following the MiD hint arm of the Munich LLM-persona paper, `--hint public` adds one paragraph with overall
 access shares to the prompt. Source: Munich Airport, *Annual Traffic Report 2025*, p. 11 (public): S-Bahn 34 %,
 ÜFEX 2 %, private car 34 %, rental & car sharing 6 %, bus & transfer services 15 %, taxi 9 %.
