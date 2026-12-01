@@ -1,7 +1,7 @@
 # Access mode choice to Munich Airport (MUC): factors, generalised travel time and LLM personas
 
 **TUM MSc project seminar "Mobility hub Munich International Airport" (WS 2026/27), Topic 3**
-Ege Can Barçin and Rodrigo Iturralde · supervisor Ioannis Tzachristas
+Ege Can Barçın and Rodrigo Iturralde · supervisor Ioannis Tzachristas
 
 This repository holds the **code, public input data and method documentation** of our study of how air passengers reach Munich Airport. The analysis also uses the Flughafen München GmbH (FMG) passenger survey and flight plans, which are confidential. Neither those files nor any results derived from them are included here. Scripts that need them are marked below, and they run only where the data are available. See [`DATA_RULES.md`](DATA_RULES.md).
 
